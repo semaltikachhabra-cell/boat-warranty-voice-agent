@@ -1,7 +1,7 @@
 {
   "name": "raise_ticket",
   "description": "Call before any transfer to a human, or when you cannot solve the problem. Confirm the summary with the caller first.",
-  "pre_call_message": "One moment, please.",
+  "pre_call_message": "Okay.",
   "parameters": {
     "type": "object",
     "properties": {

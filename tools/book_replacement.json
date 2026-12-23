@@ -1,7 +1,7 @@
 {
   "name": "book_replacement",
   "description": "Call only after you read back order, issue, date and time window AND the caller said a clear yes.",
-  "pre_call_message": "One moment, please.",
+  "pre_call_message": "Okay.",
   "parameters": {
     "type": "object",
     "properties": {

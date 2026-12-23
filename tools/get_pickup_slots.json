@@ -1,7 +1,7 @@
 {
   "name": "get_pickup_slots",
   "description": "Call only after check_warranty returned eligible true and the caller wants a replacement. If serviceable is false, offer a ticket.",
-  "pre_call_message": "One moment, please.",
+  "pre_call_message": "Okay.",
   "parameters": {
     "type": "object",
     "properties": {

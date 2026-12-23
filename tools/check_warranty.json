@@ -1,7 +1,7 @@
 {
   "name": "check_warranty",
   "description": "Call after verification, once you know which order and what is wrong. Offer a replacement only if eligible is true.",
-  "pre_call_message": "One moment, please.",
+  "pre_call_message": "Okay.",
   "parameters": {
     "type": "object",
     "properties": {

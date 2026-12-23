@@ -1,7 +1,7 @@
 {
   "name": "verify_customer",
   "description": "Call first, once the caller has given BOTH mobile number and delivery pincode. If verified is false, ask for the pincode again and share nothing.",
-  "pre_call_message": "One moment, please.",
+  "pre_call_message": "Okay.",
   "parameters": {
     "type": "object",
     "properties": {

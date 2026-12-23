@@ -1,7 +1,7 @@
 {
   "name": "get_order_status",
   "description": "Call after verification when the caller asks where an order is.",
-  "pre_call_message": "One moment, please.",
+  "pre_call_message": "Okay.",
   "parameters": {
     "type": "object",
     "properties": {
