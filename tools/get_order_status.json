@@ -7,7 +7,7 @@
     "properties": {
       "order_id": {
         "type": "string",
-        "description": "e.g. BOAT-482301"
+        "description": "from verify_customer"
       }
     },
     "required": [
