@@ -1,0 +1,27 @@
+{
+  "name": "get_pickup_slots",
+  "description": "Call only after check_warranty returned eligible true and the caller wants a replacement. If serviceable is false, offer a ticket.",
+  "pre_call_message": "One moment, please.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "pincode": {
+        "type": "string",
+        "description": "6-digit pincode from verification"
+      }
+    },
+    "required": [
+      "pincode"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "GET",
+    "param": {
+      "pincode": "%(pincode)s"
+    },
+    "url": "https://api-production-ace1b4c4.up.railway.app/v1/d2c/pickup-slots",
+    "api_token": "Bearer <CLASS_KEY>",
+    "headers": {}
+  }
+}

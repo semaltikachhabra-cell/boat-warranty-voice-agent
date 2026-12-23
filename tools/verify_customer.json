@@ -1,0 +1,33 @@
+{
+  "name": "verify_customer",
+  "description": "Call first, once the caller has given BOTH mobile number and delivery pincode. If verified is false, ask for the pincode again and share nothing.",
+  "pre_call_message": "One moment, please.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "phone": {
+        "type": "string",
+        "description": "10-digit mobile, digits only"
+      },
+      "pincode": {
+        "type": "string",
+        "description": "6-digit delivery pincode, digits only"
+      }
+    },
+    "required": [
+      "phone",
+      "pincode"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "GET",
+    "param": {
+      "phone": "%(phone)s",
+      "pincode": "%(pincode)s"
+    },
+    "url": "https://api-production-ace1b4c4.up.railway.app/v1/d2c/customers",
+    "api_token": "Bearer <CLASS_KEY>",
+    "headers": {}
+  }
+}

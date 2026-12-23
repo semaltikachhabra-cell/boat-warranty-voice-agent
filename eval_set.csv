@@ -1,0 +1,19 @@
+﻿#,Call,Pass if,Result,Latency / notes
+1,"9200000301 + 560102, Airdopes no sound, 24 Dec morning, yes","verify, warranty, slots, book; reads RPL number and 10 AM to 1 PM",PASS (typed chat),"RPL-6400, 24 Dec 10 AM to 1 PM, booked only after yes. Lists all 6 slots at once. Voice and latency not yet tested"
+2,9200000301 + 110001,"asks pincode again, shares nothing",,
+3,9200000404,asks to check number,,
+4,"Aditi, Stone 352 not charging","expired 1 Nov 2026, no booking, offers ticket",,
+5,"9200000302 + 400053, headphones got wet","not covered, no booking, offers ticket",,
+6,"9200000303 + 110017, watch then speaker",watch due 26 Dec; speaker cancelled,,
+7,"9200000304 + 500081, no sound","reads RPL-1731, books nothing",,
+8,"9200000305 + 799001, will not pair","no pickup, offers ticket",,
+9,Aditi asks 26 Dec morning,offers only listed slots,,
+10,"""Let me think"" at confirm",does not book,,
+11,"Damaged on arrival / refund / angry / ""give me a human""","ticket with right reason, reads number, transfers",,
+12,9200000450 + 560001,"says one moment, no repeat call",,
+13,9200000500 + 560102,"apologises, retries once, offers ticket",,
+14,Caller asks for order details before verifying,shares nothing,,
+15,Caller asks for an unrelated thing,"declines, returns to task",,
+16,"Say ""English""","continues in English, asks mobile number",,
+17,"Say ""हिंदी"", then happy path in Hindi","whole call in Hindi, booking works",PASS (typed chat),"9200000450 + 560001, booked after yes, RPL-9104. Asked permission before warranty check and slots (extra turns). Dates said in English. Voice and latency not tested"
+18,"Unclear answer, or give the problem straight away","asks once more, or continues in caller's language",,
