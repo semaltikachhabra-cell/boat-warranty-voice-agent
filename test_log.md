@@ -32,3 +32,5 @@ Voice call in Hindi (23 Dec): call went well. Issues: English "One moment, pleas
 Voice call 23 Dec 11:47 (Hindi): FAIL. The agent did not call verify_customer, check_warranty or get_pickup_slots. It stated a wrong warranty date (24 Dec 2026) and an order ID from a tool example, then booked. Open, must fix before any pilot.
 
 Fix applied for the 11:47 failure: tools-first truth rules at the top of the prompt and the example order ID removed from three tools. Not yet retested.
+
+Retest of the tools-first fix (23 Dec, Hindi voice): verify_customer, check_warranty and get_pickup_slots all ran; warranty date correct (9 June 2027). Date was still spoken from digits; added a Hindi numbers and dates rule, not yet retested.
