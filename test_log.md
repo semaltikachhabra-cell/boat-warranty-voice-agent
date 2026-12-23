@@ -36,3 +36,4 @@ Fix applied for the 11:47 failure: tools-first truth rules at the top of the pro
 Retest of the tools-first fix (23 Dec, Hindi voice): verify_customer, check_warranty and get_pickup_slots all ran; warranty date correct (9 June 2027). Date was still spoken from digits; added a Hindi numbers and dates rule, not yet retested.
 
 Web call from the demo page (23 Dec 12:14, English): FAIL. Read-back was correct but the model sent a 9-digit phone to verify_customer three times (422) and kept re-asking. Added a ten-digit rule to the prompt; not yet retested.
+Retest after the ten-digit rule (23 Dec, demo page web call): caller reports it worked.
